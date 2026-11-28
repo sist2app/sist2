@@ -183,7 +183,8 @@ void serve_thumbnail(struct mg_connection *nc, UNUSED(struct mg_http_message *hm
 void thumbnail_with_num(struct mg_connection *nc, struct mg_http_message *hm) {
     sist_id_t sid;
 
-    if (hm->uri.len != SIST_SID_LEN + 2 + 4 || !parse_sid(&sid, hm->uri.buf + 3)) {
+    // "/t/" + sid (SIST_SID_LEN - 1 chars) + "/" + 4-digit thumbnail number
+    if (hm->uri.len != 3 + (SIST_SID_LEN - 1) + 1 + 4 || !parse_sid(&sid, hm->uri.buf + 3)) {
         LOG_DEBUGF("serve.c", "Invalid thumbnail path: %.*s", (int) hm->uri.len, hm->uri.buf);
         HTTP_REPLY_NOT_FOUND
         return;
