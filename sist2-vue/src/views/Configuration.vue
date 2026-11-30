@@ -231,6 +231,7 @@ export default {
                 {value: "fr", text: this.$t("lang.fr")},
                 {value: "zh-CN", text: this.$t("lang.zh-CN")},
                 {value: "de", text: this.$t("lang.de")},
+                {value: "nl", text: this.$t("lang.nl")},
                 {value: "pl", text: this.$t("lang.pl")},
             ],
             queryModeOptions: [

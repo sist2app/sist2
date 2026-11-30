@@ -93,6 +93,7 @@ export default {
             en: "English",
             de: "Deutsch",
             fr: "Français",
+            nl: "Nederlands",
             pl: "Polski",
             "zh-CN": "简体中文",
         },
@@ -283,6 +284,7 @@ export default {
             en: "English",
             de: "Deutsch",
             fr: "Français",
+            nl: "Nederlands",
             pl: "Polski",
             "zh-CN": "简体中文",
         },
@@ -472,6 +474,7 @@ export default {
             en: "English",
             de: "Deutsch",
             fr: "Français",
+            nl: "Nederlands",
             pl: "Polski",
             "zh-CN": "简体中文",
         },
@@ -660,6 +663,7 @@ export default {
             en: "English",
             de: "Deutsch",
             fr: "Français",
+            nl: "Nederlands",
             pl: "Polski",
             "zh-CN": "简体中文",
         },
@@ -848,6 +852,7 @@ export default {
             en: "English",
             de: "Deutsch",
             fr: "Français",
+            nl: "Nederlands",
             pl: "Polski",
             "zh-CN": "简体中文",
         },
@@ -934,6 +939,197 @@ export default {
             selectAll: "Zaznacz wszystko",
             selectedIndex: "wybrany indeks",
             selectedIndices: "wybrane indeksy",
+        }
+    },
+    nl: {
+        filePage: {
+            notFound: "Niet gevonden"
+        },
+        searchBar: {
+            simple: "Zoeken",
+            advanced: "Geavanceerd zoeken",
+            fuzzy: "Fuzzy"
+        },
+        addTag: "Label",
+        deleteTag: "Verwijderen",
+        download: "Downloaden",
+        and: "en",
+        page: "pagina",
+        pages: "pagina's",
+        mimeTypes: "Mediatypen",
+        tags: "Labels",
+        tagFilter: "Labels filteren",
+        forExample: "Bijvoorbeeld:",
+        embeddingsSearchPlaceholder: "Zoeken met embeddings",
+        help: {
+            simpleSearch: "Eenvoudig zoeken",
+            advancedSearch: "Geavanceerd zoeken",
+            help: "Help",
+            term: "<TERM>",
+            and: "EN-operator",
+            or: "OF-operator",
+            not: "sluit één term uit",
+            quotes: "vindt de ingesloten reeks termen in precies die volgorde",
+            prefix: "vindt elke term die met het voorvoegsel begint, als het aan het eind van een woord staat",
+            parens: "groepeert expressies",
+            tildeTerm: "vindt een term binnen de opgegeven bewerkingsafstand",
+            tildePhrase: "vindt een woordgroep met het opgegeven aantal tussenliggende woorden",
+            example1:
+                "Bijvoorbeeld: <code>\"gebakken eieren\" +(aubergine | aardappel) -frittata</code> vindt de " +
+                "woordgroep <i>gebakken eieren</i> en <i>aubergine</i> of <i>aardappel</i>, maar slaat resultaten " +
+                "met <i>frittata</i> over.",
+            defaultOperator:
+                "Als <code>+</code> en <code>|</code> geen van beide zijn opgegeven, is de standaardoperator " +
+                "<code>+</code> (en).",
+            fuzzy:
+                "Als de optie <b>Fuzzy</b> is aangevinkt, worden ook gedeeltelijke overeenkomsten op basis van 3-grammen getoond.",
+            fuzzySqlite:
+                "Als de optie <b>Fuzzy</b> is aangevinkt, worden ook woorden gevonden die één tikfout afwijken " +
+                "van wat je hebt getypt.",
+            moreInfoSimple: "Zie voor meer informatie de <a target=\"_blank\" " +
+                "rel=\"noreferrer\" href=\"//www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-simple-query-string-query.html\">Elasticsearch-documentatie</a>",
+            moreInfoAdvanced: "Zie voor documentatie over geavanceerd zoeken de <a target=\"_blank\" rel=\"noreferrer\" href=\"//www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax\">Elasticsearch-documentatie</a>"
+        },
+        config: "Instellingen",
+        configDescription: "Instellingen worden direct opgeslagen in deze browser.",
+        configReset: "Instellingen terugzetten",
+        searchOptions: "Zoekopties",
+        treemapOptions: "Treemap-opties",
+        displayOptions: "Weergaveopties",
+        opt: {
+            lang: "Taal",
+            highlight: "Markering inschakelen",
+            fuzzy: "Standaard fuzzy zoeken",
+            searchInPath: "Ook in het pad van documenten zoeken",
+            suggestPath: "Automatisch aanvullen in de padfilterbalk",
+            fragmentSize: "Contextgrootte van markeringen",
+            fragmentCount: "Aantal gemarkeerde fragmenten",
+            queryMode: "Zoekmodus",
+            displayMode: "Weergave",
+            columns: "Aantal kolommen",
+            treemapType: "Treemap-type",
+            treemapTiling: "Treemap-indeling",
+            treemapColorGroupingDepth: "Kleurgroeperingsdiepte treemap (plat)",
+            treemapColor: "Treemap-kleur (getrapt)",
+            treemapSize: "Treemap-grootte",
+            theme: "Thema",
+            lightboxLoadOnlyCurrent: "Afbeeldingen op volle grootte van naastgelegen dia's niet vooraf laden in de afbeeldingsviewer.",
+            slideDuration: "Duur per dia",
+            resultSize: "Aantal resultaten per pagina",
+            tagOrOperator: "OF-operator gebruiken bij meerdere labels.",
+            hideDuplicates: "Dubbele resultaten verbergen op basis van checksum",
+            hideLegacy: "De 'legacyES'-melding over Elasticsearch verbergen",
+            updateMimeMap: "Mediatypenboom live bijwerken",
+            useDatePicker: "Datumkiezer gebruiken in plaats van een schuifregelaar",
+            vidPreviewInterval: "Duur per frame van videovoorbeeld in ms",
+            simpleLightbox: "Animaties in de afbeeldingsviewer uitschakelen",
+            showTagPickerFilter: "Labelfilterbalk tonen",
+            featuredFields: "Javascript-sjabloon voor uitgelichte velden. Verschijnt in de zoekresultaten.",
+            featuredFieldsList: "Beschikbare variabelen",
+        },
+        queryMode: {
+            simple: "Eenvoudig",
+            advanced: "Geavanceerd",
+        },
+        lang: {
+            en: "English",
+            de: "Deutsch",
+            fr: "Français",
+            nl: "Nederlands",
+            pl: "Polski",
+            "zh-CN": "简体中文",
+        },
+        displayMode: {
+            grid: "Raster",
+            list: "Lijst",
+        },
+        columns: {
+            auto: "Automatisch"
+        },
+        treemapType: {
+            cascaded: "Getrapt",
+            flat: "Plat (compact)"
+        },
+        treemapSize: {
+            small: "Klein",
+            medium: "Middel",
+            large: "Groot",
+            xLarge: "Extra groot",
+            xxLarge: "Extra extra groot",
+            custom: "Aangepast",
+        },
+        treemapTiling: {
+            binary: "Binair",
+            squarify: "Vierkant",
+            slice: "Horizontaal",
+            dice: "Verticaal",
+            sliceDice: "Horizontaal & verticaal",
+        },
+        theme: {
+            light: "Licht",
+            black: "Zwart"
+        },
+        hit: "resultaat",
+        hits: "resultaten",
+        details: "Details",
+        stats: "Statistieken",
+        queryTime: "Zoektijd",
+        totalSize: "Totale grootte",
+        pathBar: {
+            placeholder: "Pad filteren",
+            modalTitle: "Pad kiezen",
+            remove: "Verwijderen"
+        },
+        debug: "Foutopsporingsinformatie",
+        debugDescription: "Informatie die nuttig is bij het opsporen van fouten. Heb je een bug gevonden of een idee" +
+            " voor een nieuwe functie, meld het dan <a href='https://github.com/sist2app/sist2/issues/new/choose'>hier</a>.",
+        tagline: "Slogan",
+        toast: {
+            esConnErrTitle: "Verbindingsfout met Elasticsearch",
+            esConnErr: "De sist2-webmodule kon geen verbinding maken met Elasticsearch." +
+                " Zie de serverlogs voor meer informatie.",
+            loadErr: "sist2 kon de zoekpagina niet laden. Controleer of de zoekbackend bereikbaar is;" +
+                " zie de serverlogs voor meer informatie.",
+            esQueryErrTitle: "Zoekfout",
+            esQueryErr: "De zoekopdracht kon niet worden verwerkt of uitgevoerd; raadpleeg de documentatie over geavanceerd zoeken. " +
+                "Zie de serverlogs voor meer informatie.",
+            dupeTagTitle: "Dubbel label",
+            dupeTag: "Dit document heeft dit label al.",
+            invalidTagTitle: "Ongeldig label",
+            invalidTag: "Labelnamen mogen het teken '#' niet bevatten.",
+            copiedToClipboard: "Gekopieerd naar klembord"
+        },
+        saveTagModalTitle: "Label toevoegen",
+        saveTagPlaceholder: "Labelnaam",
+        confirm: "Bevestigen",
+        indexPickerPlaceholder: "Kies een index",
+        sort: {
+            relevance: "Relevantie",
+            dateAsc: "Datum (oudste eerst)",
+            dateDesc: "Datum (nieuwste eerst)",
+            sizeAsc: "Grootte (kleinste eerst)",
+            sizeDesc: "Grootte (grootste eerst)",
+            nameAsc: "Naam (A-z)",
+            nameDesc: "Naam (Z-a)",
+            random: "Willekeurig",
+        },
+        d3: {
+            mimeCount: "Verdeling van het aantal bestanden per mediatype",
+            mimeSize: "Verdeling van de grootte per mediatype",
+            dateHistogram: "Verdeling van de wijzigingsdatum van bestanden",
+            sizeHistogram: "Verdeling van de bestandsgrootte",
+            noStats: "Geen statistieken voor deze index.",
+        },
+        mimePicker: {
+            selectAll: "Alles selecteren",
+            selectNone: "Niets selecteren",
+            invert: "Selectie omkeren",
+        },
+        indexPicker: {
+            selectNone: "Niets selecteren",
+            selectAll: "Alles selecteren",
+            selectedIndex: "geselecteerde index",
+            selectedIndices: "geselecteerde indexen",
         }
     }
 }

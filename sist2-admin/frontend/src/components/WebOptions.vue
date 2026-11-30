@@ -11,6 +11,7 @@
                         <option value="zh-CN">zh-CN</option>
                         <option value="pl">pl</option>
                         <option value="de">de</option>
+                        <option value="nl">nl</option>
                     </select>
                 </div>
                 <div class="col-md-6 mb-2 d-flex flex-column justify-content-end">
