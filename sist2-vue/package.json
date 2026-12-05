@@ -37,7 +37,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue2": "^2.3.3",
-    "terser": "^5.44.0",
+    "terser": "^5.51.4",
     "vite": "^7.1.12"
   },
   "browserslist": [
