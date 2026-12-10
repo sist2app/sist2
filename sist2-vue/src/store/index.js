@@ -35,7 +35,7 @@ export default new Vuex.Store({
         optHideDuplicates: true,
         optTheme: "light",
         optThemeIsDefault: true,
-        optDisplay: "grid",
+        optDisplay: "list",
         optFeaturedFields: "",
 
         optSize: 60,

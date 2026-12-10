@@ -1,7 +1,8 @@
 <template>
     <div id="app" :class="getClass()" v-if="!authLoading">
-        <NavBar></NavBar>
-        <router-view v-if="!configLoading"/>
+        <ConceptShell v-if="!authLoading">
+            <router-view v-if="!configLoading"/>
+        </ConceptShell>
     </div>
     <div class="loading-page" v-else>
         <div class="loading-spinners">
@@ -16,7 +17,8 @@
 </template>
 
 <script>
-import NavBar from "@/components/NavBar.vue";
+import ConceptShell from "@/components/ConceptShell.vue";
+import "@/assets/concept.css";
 import {mapActions, mapGetters, mapMutations} from "vuex";
 import Sist2Api from "@/Sist2Api";
 import {setupAuth0} from "@/main";
@@ -24,7 +26,7 @@ import Sist2ElasticsearchQuery from "@/Sist2ElasticsearchQuery";
 import Sist2SqliteQuery from "@/Sist2SqliteQuery";
 
 export default {
-    components: {NavBar},
+    components: {ConceptShell},
     data() {
         return {
             configLoading: false,
@@ -36,6 +38,9 @@ export default {
         ...mapGetters(["optTheme"]),
     },
     mounted() {
+        // The tokens in concept.css live on the body, together with the canvas colour
+        document.body.classList.add("sist2-concept");
+
         this.$store.dispatch("loadConfiguration").then(() => {
             this.$root.$i18n.locale = this.$store.state.optLang;
         });

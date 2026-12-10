@@ -1,18 +1,20 @@
 <template>
-    <b-list-group class="mt-3">
-        <DocListItem v-for="doc in docs" :key="sid(doc)" :doc="doc"></DocListItem>
-    </b-list-group>
+    <div class="sist2-rows">
+        <ConceptDocRow v-for="doc in docs" :key="sid(doc)" :doc="doc"
+                       :selected="selected !== null && sid(selected) === sid(doc)"
+                       @select="$emit('select', $event)"></ConceptDocRow>
+    </div>
 </template>
 
 <script>
 import {sid} from "@/util";
-import DocListItem from "@/components/DocListItem.vue";
+import ConceptDocRow from "@/components/ConceptDocRow.vue";
 import Vue from "vue";
 
 export default Vue.extend({
     name: "DocList",
-    components: {DocListItem},
-    props: ["docs", "append"],
+    components: {ConceptDocRow},
+    props: ["docs", "append", "selected"],
     mounted() {
         window.addEventListener("scroll", () => {
             const threshold = 400;

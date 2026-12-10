@@ -32,6 +32,8 @@ Vue.use(VueRouter);
 
 const i18n = new VueI18n({
     locale: "en",
+    // A key added for one locale must not render as a key path in the other four
+    fallbackLocale: "en",
     messages: messages
 });
 
